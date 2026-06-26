@@ -13,9 +13,10 @@ class MahasiswaMandiri extends Mahasiswa {
         $this->namaWali    = $data_db['nama_wali'];
     }
 
-    // Implementasi Method Abstract
+    // Implementasi Method Abstract (Overriding)
     public function hitungTagihanSemester() {
-        return $this->tarifUktNominal;
+        // Total Tagihan = tarifUktNominal + biaya operasional (Rp 100.000)
+        return $this->tarifUktNominal + 100000;
     }
 
     public function tampilkanSpesifikasiAkademik() {

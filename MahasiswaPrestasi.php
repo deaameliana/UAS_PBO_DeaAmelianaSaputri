@@ -13,9 +13,10 @@ class MahasiswaPrestasi extends Mahasiswa {
         $this->minimalIpkSyarat     = $data_db['minimal_ipk_syarat'];
     }
 
-    // Implementasi Method Abstract
+    // Implementasi Method Abstract (Overriding)
     public function hitungTagihanSemester() {
-        return 0; // Beasiswa prestasi dicover 100%
+        // Total Tagihan = 25% dari tarif UKT (Mendapat potongan 75%)
+        return $this->tarifUktNominal * 0.25;
     }
 
     public function tampilkanSpesifikasiAkademik() {

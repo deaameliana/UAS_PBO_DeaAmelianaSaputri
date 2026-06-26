@@ -13,9 +13,10 @@ class MahasiswaBidikmisi extends Mahasiswa {
         $this->danaSakuSubsidi = $data_db['dana_saku_subsidi'];
     }
 
-    // Implementasi Method Abstract
+    // Implementasi Method Abstract (Overriding)
     public function hitungTagihanSemester() {
-        return 0; // Bidikmisi tidak membayar UKT
+        // Total Tagihan = 0 (Digratiskan penuh, ditanggung negara)
+        return 0; 
     }
 
     public function tampilkanSpesifikasiAkademik() {
